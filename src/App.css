@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+body, #root, .app-container {
+	margin: 0;
+	padding: 0;
+	min-height: 100vh;
+	background: #020c1c;
+	color: #fff;
+  font-family: "Rubik", sans-serif;
+  	letter-spacing: 0.01em;
+	font-smooth: always;
+}
+
+main {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 2rem 1.5rem;
+	box-sizing: border-box;
+}
+
+section {
+	margin-bottom: 3rem;
+}
+
+/* RTL Support */
+[dir="rtl"] {
+	text-align: right;
+}
+
+[dir="rtl"] .navbar-links {
+	flex-direction: row-reverse;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+	body, #root, .app-container {
+		overflow-x: hidden;
+	}
+
+	main {
+		padding: 1.5rem 1rem;
+	}
+
+	section {
+		margin-bottom: 2rem;
+	}
+	
+	[dir="rtl"] .navbar-links {
+		flex-direction: column;
+	}
+}
+
+@media (max-width: 480px) {
+	main {
+		padding: 1rem 0.5rem;
+	}
+
+	section {
+		margin-bottom: 1.5rem;
+	}
+}
+
+
+
